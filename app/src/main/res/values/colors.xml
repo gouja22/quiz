@@ -1,0 +1,14 @@
+<resources>
+    <color name="green_900">#1B5E20</color>
+    <color name="green_700">#388E3C</color>
+    <color name="green_500">#4CAF50</color>
+    <color name="green_200">#A5D6A7</color>
+    <color name="green_50">#E8F5E9</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="text_primary">#1F2933</color>
+    <color name="text_secondary">#52606D</color>
+    <color name="correct">#2E7D32</color>
+    <color name="wrong">#C62828</color>
+    <color name="surface">#F7FBF7</color>
+</resources>
